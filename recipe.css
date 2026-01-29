@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+header {
+    background-color: #ff6347;
+    
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+    image-orientation: from-image;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+
+}
+h1 {
+    background-image: r9vofhtakdayebyafjun.jpg;
+    margin: 0;
+    font-size: 2.5em;
+}
+<div class="header">
+    img {
+        display: block;
+        margin: 0 auto;
+        max-width: 100%;
+        height: auto;
+        text-align: center;
+    }
+}
+section {
+    padding: 20px;
+    margin: 20px;
+    background-color: rgb(219, 146, 207);
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+h2, h3, h5 {
+    color: #ff6347;
+}
+ol {
+    padding-left: 20px;
+}
+.nutritional {
+    margin-top: 20px;
+}
+.nutritional table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.nutritional th, .nutritional td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+.nutritional th {
+    background-color: #ff6347;
+    color: white;
+}
+.nutritional ul {
+    list-style-type: none;
+    padding: 0;
+}
+.nutritional li {
+    margin: 5px 0;
+}
+.nutritional h5 {
+    margin-bottom: 10px;
+}
+.nutritional p {
+    margin-bottom: 15px;
+}
+.nutritional section {
+    margin-top: 30px;
+}
